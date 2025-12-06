@@ -1,0 +1,10 @@
+py -3.12 -m venv emoji_env
+
+
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+
+
+.\emoji_env\Scripts\activate
+
+
+python emoji_reactor.py
